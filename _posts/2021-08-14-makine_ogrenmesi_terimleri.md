@@ -1,6 +1,6 @@
 ---
 title: 'Makine Öğrenmesi Terimleri'
-date: 2021-08-14
+date: 2021-08-12
 permalink: /posts/2021/08/makine-ogrenmesi-terimleri/
 tags:
   - machine learning
