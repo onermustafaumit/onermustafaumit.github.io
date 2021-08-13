@@ -5,7 +5,6 @@ permalink: /posts/2021/08/makine-ogrenmesi-terimleri/
 tags:
   - machine learning
   - makine ogrenmesi
-  - makine ogrenmesi
 ---
 
 # Machine Learning - Makine Öğrenmesi
