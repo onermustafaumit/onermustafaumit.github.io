@@ -20,9 +20,9 @@ author_profile: true
 1. Babak Ehteshami Bejnordi, Mitko Veta, Paul Johannes van Diest, Bram van Ginneken, Nico Karssemeijer, Geert Litjens, Jeroen A. W. M. van der Laak, and the CAMELYON16 Consortium [including **Mustafa Umit Oner**]. Diagnostic Assessment of Deep Learning Algorithms for Detection of Lymph Node Metastases in Women With Breast Cancer. *JAMA*, 318(22):2199–2210, 12 2017 [(pdf)](https://jamanetwork.com/journals/jama/fullarticle/2665774)
 
 ## Papers Under Review and In Manuscript Preparation
-3. **Mustafa Umit Oner**, Jared Marc Song Kye-Jet, Hwee Kuan Lee, and Wing-Kin Sung. Distribution
+3. **Mustafa Umit Oner**, Jianbin Chen, Egor Revkov, Anne James, Seow Ye Heng, Arife Neslihan Kaya, Jacob Josiah Santiago Alvarez, Angela Takano, Xin Min Cheng, Tony Kiat Hon Lim, Daniel Shao Weng Tan, Weiwei Zhai, Anders Jacobsen Skanderup, Wing-Kin Sung, and Hwee Kuan Lee. Obtaining spatially resolved tumor purity maps using deep multiple instance learning in a pan-cancer study. [*Under Review*], 2021
+2. **Mustafa Umit Oner**, Jared Marc Song Kye-Jet, Hwee Kuan Lee, and Wing-Kin Sung. Distribution
 based mil pooling filters are superior to point estimate based counterparts. [*Under Review*], 2021
-2. **Mustafa Umit Oner**, Jianbin Chen, Egor Revkov, Anne James, Seow Ye Heng, Arife Neslihan Kaya, Jacob Josiah Santiago Alvarez, Angela Takano, Xin Min Cheng, Tony Kiat Hon Lim, Daniel Shao Weng Tan, Weiwei Zhai, Anders Jacobsen Skanderup, Wing-Kin Sung, and Hwee Kuan Lee. Obtaining spatially resolved tumor purity maps using deep multiple instance learning in a pan-cancer study. [*In Preparation*], 2021
 1. **Mustafa Umit Oner**, Mei Ying Ng, Danilo Medina Giron, Chin Fong Wong, Wing-Kin Sung, and Hwee Kuan Lee. Deep learning based multi-resolution whole slide processing pipeline detects malignant glands in prostate core needle biopsies. [*In Preparation*], 2021
 
 ## Preprints (Not peer reviewed)
