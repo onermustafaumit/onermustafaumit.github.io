@@ -7,7 +7,7 @@ author_profile: true
 
 How strong are the weak labels in digital histopathology?
 ---
-1. Seminar, Center for Virology and Vaccine Research, Harvard Medical School, Online **September 2021**
+1. Seminar, Center for Virology and Vaccine Research, Harvard Medical School, Boston, MA, USA, Online **September 2021**
 
 Deep Learning To Improve Cancer Diagnosis
 ---
