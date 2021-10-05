@@ -5,6 +5,22 @@ permalink: /talks/
 author_profile: true
 ---
 
+How strong are the weak labels in digital histopathology?
+---
+1. Seminar, Center for Virology and Vaccine Research, Harvard Medical School, Online **September 2021**
+
+Deep Learning To Improve Cancer Diagnosis
+---
+1. Poster Presentation, Bioinformatics Institute, A\*STAR, Singapore, Online **September 2021**
+
+Exploiting Coarse Level Labels of Tissue Images Using Deep Learning To Improve Cancer Diagnosis
+---
+1. Seminar, Artificial Intelligence, Analytics And Informatics (AI3), Singapore, Online  **September 2021**
+
+Novel Multiple Instance Learning Models for Digital Histopathology
+---
+1. Seminar, Computer Engineering, TOBB ETU, Turkey, Online  **August 2021**
+
 Predicting Genetic Intra-tumor Heterogeneity From Digital Histopathology Slides
 ---
 1. Poster Presentation, European Congress on Digital Pathology **(June 2021)**
