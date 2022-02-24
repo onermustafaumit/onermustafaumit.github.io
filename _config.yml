@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Mustafa Umit Oner"
 title_separator          : "-"
 name                     : &name "Mustafa Umit Oner"
-description              : &description "Ph.D. student in National University of Singapore"
+description              : &description ""
 url                      : https://onermustafaumit.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "onermustafaumit/onermustafaumit.github.io"
@@ -83,7 +83,7 @@ author:
   name             : "Mustafa Umit Oner"
   avatar           : "profile.png"
   bio              : "Machine Learning & Digital Pathology"
-  location         : "Singapore"
+  location         : "Istanbul"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=ELQAk70AAAAJ&hl=en"
