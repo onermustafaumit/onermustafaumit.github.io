@@ -25,8 +25,8 @@ author_profile: true
 
 <!-- 1. **Mustafa Umit Oner**, Jared Marc Song Kye-Jet, Hwee Kuan Lee, and Wing-Kin Sung. Distribution
 based mil pooling filters are superior to point estimate based counterparts. [*Under Review*], 2021 -->
-1. **Mustafa Umit Oner**, Mei Ying Ng, Danilo Medina Giron, Cecilia Ee Chen Xi, Louis Ang Yuan Xiang, Malay Singh, Weimiao Yu, Wing-Kin Sung, Chin Fong Wong, Hwee Kuan Lee. [*Under Review*], 2022. [(pdf)](https://www.biorxiv.org/content/10.1101/2022.02.06.479283v1) [(code)](https://doi.org/10.5281/zenodo.5982398) [(data)](https://doi.org/10.5281/zenodo.5971764)
-1. **Mustafa Umit Oner**, İlker Şahin, Ozan Keysan. [*Under Review*], 2022. [(pdf)](https://www.techrxiv.org/articles/preprint/Neural_Networks_Detect_Inter-Turn_Short_Circuit_Faults_Using_Inverter_Switching_Statistics/19145444) [(code and data)](https://doi.org/10.21227/chp0-5x97)
+1. **Mustafa Umit Oner**, Mei Ying Ng, Danilo Medina Giron, Cecilia Ee Chen Xi, Louis Ang Yuan Xiang, Malay Singh, Weimiao Yu, Wing-Kin Sung, Chin Fong Wong, Hwee Kuan Lee. An AI-assisted Tool For Efficient Prostate Cancer Diagnosis. [*Under Review*], 2022. [(pdf)](https://www.biorxiv.org/content/10.1101/2022.02.06.479283v1) [(code)](https://doi.org/10.5281/zenodo.5982398) [(data)](https://doi.org/10.5281/zenodo.5971764)
+1. **Mustafa Umit Oner**, İlker Şahin, Ozan Keysan. Neural Networks Detect Inter-Turn Short Circuit Faults Using Inverter Switching Statistics. [*Under Review*], 2022. [(pdf)](https://www.techrxiv.org/articles/preprint/Neural_Networks_Detect_Inter-Turn_Short_Circuit_Faults_Using_Inverter_Switching_Statistics/19145444) [(code and data)](https://doi.org/10.21227/chp0-5x97)
 
 ## Preprints (Not peer reviewed)
 1. **Mustafa Umit Oner**, Jared Marc Song Kye-Jet, Hwee Kuan Lee, and Wing-Kin Sung. Studying the effect of mil pooling filters on mil tasks. arXiv preprint arXiv:2006.01561, 2020 [(pdf)](https://arxiv.org/abs/2006.01561) [(code)](https://github.com/onermustafaumit/mil_pooling_filters)
