@@ -17,7 +17,6 @@ author_profile: true
 
 ## Papers at Highly Selective Journals and Conferences (Peer reviewed)
 1. **Mustafa Umit Oner**, Jianbin Chen, Egor Revkov, Anne James, Seow Ye Heng, Arife Neslihan Kaya, Jacob Josiah Santiago Alvarez, Angela Takano, Xin Min Cheng, Tony Kiat Hon Lim, Daniel Shao Weng Tan, Weiwei Zhai, Anders Jacobsen Skanderup, Wing-Kin Sung, and Hwee Kuan Lee. Obtaining spatially resolved tumor purity maps using deep multiple instance learning in a pan-cancer study. *Patterns*, 3(2):100399, 2022 [(pdf)](https://doi.org/10.1016/j.patter.2021.100399) [(code)](https://doi.org/10.5281/zenodo.5606981)
-1. **Mustafa Umit Oner**, Wing-Kin Sung, and Hwee Kuan Lee. Oner, Sung, and Lee: Researchers in digital pathology for the future of modern medicine. *Patterns*, 3(2):100447, 2022 [(pdf)](https://doi.org/10.1016/j.patter.2022.100447)
 1. **Mustafa Umit Oner**, Hwee Kuan Lee, and Wing-Kin Sung. Weakly supervised clustering by exploiting unique class count. In *International Conference on Learning Representations*, 2020 [(pdf)](https://openreview.net/pdf?id=B1xIj3VYvr) [(code)](http://bit.ly/uniqueclasscount)
 1. Babak Ehteshami Bejnordi, Mitko Veta, Paul Johannes van Diest, Bram van Ginneken, Nico Karssemeijer, Geert Litjens, Jeroen A. W. M. van der Laak, and the CAMELYON16 Consortium [including **Mustafa Umit Oner**]. Diagnostic Assessment of Deep Learning Algorithms for Detection of Lymph Node Metastases in Women With Breast Cancer. *JAMA*, 318(22):2199–2210, 12 2017 [(pdf)](https://jamanetwork.com/journals/jama/fullarticle/2665774)
 
@@ -36,3 +35,5 @@ based mil pooling filters are superior to point estimate based counterparts. [*U
 1. **Mustafa Umit Oner**, Jianbin Chen, Weiwei Zhai, Wing-Kin Sung, and Hwee Kuan Lee. Predicting genetic intra-tumor heterogeneity from digital histopathology slides. In European Congress on Digital Pathology, 2021
 1. **Mustafa Umit Oner**, Hwee Kuan Lee, and Wing-Kin Sung. A fully automated pipeline for human epidermal growth factor receptor 2 expression prediction in invasive breast cancer. In European Congress on Digital Pathology, 2020
 
+## Interviews
+1. **Mustafa Umit Oner**, Wing-Kin Sung, and Hwee Kuan Lee. Oner, Sung, and Lee: Researchers in digital pathology for the future of modern medicine. *Patterns*, 3(2):100447, 2022 [(pdf)](https://doi.org/10.1016/j.patter.2022.100447)
