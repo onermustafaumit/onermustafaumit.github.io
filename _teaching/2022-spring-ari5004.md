@@ -1,5 +1,5 @@
 ---
-title: "ARI5004 Deep Learning"
+title: "ARI5004 - Deep Learning (2022 Spring)"
 collection: teaching
 type: "Graduate course"
 permalink: /teaching/2022-spring-ari5004
@@ -9,4 +9,5 @@ location: "Istanbul, Turkey"
 ---
 
 
+[Syllabus]({{ site.url }}/files/ari5004_syllabus__2022_spring.pdf)
 
