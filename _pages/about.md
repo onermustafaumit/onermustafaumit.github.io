@@ -8,9 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-**Assistant Professor (Since Jan 2022)**
-Artificial Intelligence Engineering
-Bahcesehir University
+**Assistant Professor (Since Jan 2022)**  
+Artificial Intelligence Engineering  
+Bahcesehir University  
 
 
 
