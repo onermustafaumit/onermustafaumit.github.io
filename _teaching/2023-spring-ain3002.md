@@ -8,5 +8,4 @@ date: 2023-01-01
 location: "Istanbul, Turkey"
 ---
 
-
-
+[Syllabus]({{ site.url }}/files/ain3002_syllabus__2023_spring.pdf)
