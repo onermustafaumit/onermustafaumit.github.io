@@ -10,6 +10,3 @@ location: "Istanbul, Turkey"
 
 
 
-
-
-
