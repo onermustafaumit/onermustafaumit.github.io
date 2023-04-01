@@ -8,7 +8,7 @@ date: 2022-01-01
 location: "Istanbul, Turkey"
 ---
 
-aaa
+  
 
 [Syllabus]({{ site.url }}/files/ari5004_syllabus__2022_spring.pdf)
 
