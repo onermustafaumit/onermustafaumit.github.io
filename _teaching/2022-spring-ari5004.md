@@ -10,8 +10,5 @@ location: "Istanbul, Turkey"
 
 aaa
 
-Files
-======
-
 [Syllabus]({{ site.url }}/files/ari5004_syllabus__2022_spring.pdf)
 
