@@ -8,6 +8,8 @@ redirect_from:
   - /about.html
 ---
 
+ACADEMIC APPOINTMENT
+---
 **Assistant Professor (Since Jan 2022)**  
 Artificial Intelligence Engineering  
 Bahcesehir University  
