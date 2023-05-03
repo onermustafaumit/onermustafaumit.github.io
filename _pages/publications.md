@@ -16,6 +16,7 @@ author_profile: true
 {% endfor %} -->
 
 ## Papers at Highly Selective Journals and Conferences (Peer reviewed)
+1. **Mustafa Umit Oner**, Jared Marc Song Kye-Jet, Hwee Kuan Lee, Wing-Kin Sung. Distribution based MIL pooling filters: Experiments on a lymph node metastases dataset. *Medical Image Analysis*, 102813, 2023. [(pdf)](https://doi.org/10.1016/j.media.2023.102813) [(code and data)](https://github.com/onermustafaumit/mil_pooling_filters)
 1. **Mustafa Umit Oner**, Mei Ying Ng, Danilo Medina Giron, Cecilia Ee Chen Xi, Louis Ang Yuan Xiang, Malay Singh, Weimiao Yu, Wing-Kin Sung, Chin Fong Wong, Hwee Kuan Lee. An AI-assisted Tool For Efficient Prostate Cancer Diagnosis In Low-grade and Low-volume Cases. *Patterns*, 3(12):100642, 2022. [(pdf)](https://doi.org/10.1016/j.patter.2022.100642) [(code)](https://doi.org/10.5281/zenodo.5982397) [(data)](https://doi.org/10.5281/zenodo.5971763)
 1. **Mustafa Umit Oner**, Jianbin Chen, Egor Revkov, Anne James, Seow Ye Heng, Arife Neslihan Kaya, Jacob Josiah Santiago Alvarez, Angela Takano, Xin Min Cheng, Tony Kiat Hon Lim, Daniel Shao Weng Tan, Weiwei Zhai, Anders Jacobsen Skanderup, Wing-Kin Sung, and Hwee Kuan Lee. Obtaining spatially resolved tumor purity maps using deep multiple instance learning in a pan-cancer study. *Patterns*, 3(2):100399, 2022 [(pdf)](https://doi.org/10.1016/j.patter.2021.100399) [(code)](https://doi.org/10.5281/zenodo.5606981)
 1. **Mustafa Umit Oner**, Hwee Kuan Lee, and Wing-Kin Sung. Weakly supervised clustering by exploiting unique class count. In *International Conference on Learning Representations*, 2020 [(pdf)](https://openreview.net/pdf?id=B1xIj3VYvr) [(code)](http://bit.ly/uniqueclasscount)
@@ -28,7 +29,7 @@ based mil pooling filters are superior to point estimate based counterparts. [*U
 1. **Mustafa Umit Oner**, İlker Şahin, Ozan Keysan. Neural Networks Detect Inter-Turn Short Circuit Faults Using Inverter Switching Statistics. [*Under Review*], 2022. [(pdf)](https://www.techrxiv.org/articles/preprint/Neural_Networks_Detect_Inter-Turn_Short_Circuit_Faults_Using_Inverter_Switching_Statistics/19145444) [(code and data)](https://doi.org/10.5281/zenodo.6774359)
 
 ## Preprints (Not peer reviewed)
-1. **Mustafa Umit Oner**, Jared Marc Song Kye-Jet, Hwee Kuan Lee, and Wing-Kin Sung. Studying the effect of mil pooling filters on mil tasks. arXiv preprint arXiv:2006.01561, 2020 [(pdf)](https://arxiv.org/abs/2006.01561) [(code)](https://github.com/onermustafaumit/mil_pooling_filters)
+<!-- 1. **Mustafa Umit Oner**, Jared Marc Song Kye-Jet, Hwee Kuan Lee, and Wing-Kin Sung. Studying the effect of mil pooling filters on mil tasks. arXiv preprint arXiv:2006.01561, 2020 [(pdf)](https://arxiv.org/abs/2006.01561) [(code)](https://github.com/onermustafaumit/mil_pooling_filters) -->
 1. **Mustafa Umit Oner**, Yi-Chih Cheng, Hwee Kuan Lee, and Wing-Kin Sung. Training machine learning models on patient level data segregation is crucial in practical clinical applications. medRxiv, 2020 [(pdf)](https://www.medrxiv.org/content/10.1101/2020.04.23.20076406v1)
 
 ## Abstracts at Conferences (Peer reviewed)
