@@ -23,17 +23,15 @@ I then completed a **Ph.D. in Computer Science** at the **National University of
 
 <p class="kicker">Bahçeşehir University · 2022–2023</p>
 
-From January 2022 to November 2023 I was an **Assistant Professor of Artificial Intelligence Engineering** at **Bahçeşehir University** in Istanbul. There I founded the **BAU Medical AI Research Laboratory**. I supervised 3 graduate and 13 undergraduate students from AI Engineering and the School of Medicine. Their projects included survival prediction from colorectal cancer images, tissue detection in pathology slides, structured data extraction from pathology reports, self-supervised learning for computational pathology, and diagnostic models for pregnancy ultrasound and dental imaging.
+From January 2022 to November 2023 I was an **Assistant Professor of Artificial Intelligence Engineering** at **Bahçeşehir University** in Istanbul. There I set up and led the **BAU Medical AI Research Laboratory**. I supervised 3 graduate and 13 undergraduate students from AI Engineering and the School of Medicine. Their projects included survival prediction from colorectal cancer images, tissue detection in pathology slides, structured data extraction from pathology reports, self-supervised learning for computational pathology, and diagnostic models for pregnancy ultrasound and dental imaging.
 
-I continued collaborating with partners in Singapore, Hong Kong and Malaysia on deep learning for diagnosis and prognosis. With colleagues at METU I also applied neural networks to power electronics, which led to papers in IEEE Transactions on Energy Conversion, Power Electronics and Industrial Electronics. I taught introductory AI, data science and deep learning at undergraduate and graduate level.
+I continued collaborating with partners in Singapore, Hong Kong and Malaysia on deep learning for diagnosis and prognosis. With colleagues at METU I also applied neural networks to power electronics. I taught introductory AI, data science and deep learning at undergraduate and graduate level.
 
 ## Game intelligence
 
 <p class="kicker">Peak Games · 2023–present</p>
 
-I joined **Peak Games** as a Senior Data Scientist in December 2023 and became **Lead Data Scientist** in January 2026. I work where data, player behavior and game design meet. My focus is game AI, especially player segmentation and personalized level generation, with the aim of more engaging and adaptive player experiences. I build the data pipelines and experimentation needed to run these ideas in live games, and I work closely with product and engineering teams to ship them.
-
-The domain changed, but much of the work did not. It still means learning about individuals from indirect, aggregate signals, being careful about what a model can and cannot support, and turning analysis into decisions that other teams can use.
+I joined **Peak Games** as a Senior Data Scientist in December 2023 and became **Lead Data Scientist** in January 2026. My focus is game AI, especially player segmentation and personalized level generation. I contribute to the data pipelines and experimentation that let these ideas be tested in live games, working closely with product and engineering teams.
 
 ---
 

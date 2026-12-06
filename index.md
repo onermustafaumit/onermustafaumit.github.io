@@ -1,6 +1,6 @@
 ---
 title: Mustafa Ümit Öner
-description: Data scientist working across player behavior, personalization and machine learning. From personalized medicine to personalized gaming.
+description: Lead Data Scientist at Peak Games working on player modeling and game personalization. Previously machine learning researcher in computational pathology (PhD NUS, ICLR).
 redirect_from:
   - /about.html
   - /year-archive/
@@ -10,15 +10,14 @@ redirect_from:
   <img src="/images/portrait-480.jpg" alt="Portrait of Mustafa Ümit Öner" width="120" height="120">
   <div>
     <h1>Mustafa Ümit Öner</h1>
-    <p class="tagline">From personalized medicine to personalized gaming.<br>Understanding individuals, building adaptive systems.</p>
+    <p class="tagline">From personalized medicine to personalized gaming.</p>
+    <p class="role">Lead Data Scientist at Peak Games · player modeling &amp; personalization</p>
   </div>
 </div>
 
-<p class="lede">I work with data to understand individuals. Today that means players: how they behave, what they need from a game, and how a game can adapt to them.</p>
+<p class="lede">I work on modeling individual players: how they play, and how a game can adapt to them. Before games, I spent a decade on machine learning for cancer pathology. That meant a PhD at NUS, papers at ICLR and in <em>Patterns</em>, and a medical AI lab I set up as an assistant professor.</p>
 
-I started in machine learning and medical AI, building models that read pathology slides so that diagnosis could account for the specifics of each patient's tissue. I now bring the same research habits to games. I work where data, player behavior and game design meet, with the aim of making player experiences more adaptive.
-
-The two fields are very different, and the stakes are not comparable. The core question carries over, though. How do you learn something reliable about one person from noisy, indirect signals, and then act on it responsibly?
+Different stakes, same core problem: learning something reliable about one person from noisy, indirect signals, and acting on it carefully.
 
 ## Now
 
@@ -28,7 +27,7 @@ The two fields are very different, and the stakes are not comparable. The core q
 
 <ul class="entries">
   <li>
-    <h3><a href="/work/#patient-to-player">Patient modeling → player modeling</a></h3>
+    <h3><a href="/work/#patient-to-player">Patient modeling to player modeling</a></h3>
     <p>What medical AI taught me about modeling individuals, and what carries over to games.</p>
   </li>
   <li>
@@ -45,7 +44,7 @@ More about my background is on the [About](/about/) page, and my publications ar
 
 ## Contact {#contact}
 
-You can find me here:
+LinkedIn is the best way to reach me.
 
 <ul class="links">
 {% for link in site.links %}  <li><a href="{{ link.url }}">{{ link.name }}</a></li>

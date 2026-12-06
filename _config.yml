@@ -1,7 +1,7 @@
 # Site settings. Restart `bundle exec jekyll serve` after editing this file.
 
 title: Mustafa Ümit Öner
-tagline: From Personalized Medicine to Personalized Gaming
+tagline: Lead Data Scientist, Player Modeling & Personalization
 description: >-
   Mustafa Ümit Öner is a data scientist working across player behavior,
   personalization and machine learning. He moved from medical AI research
@@ -49,7 +49,7 @@ kramdown:
 
 defaults:
   - scope: { path: "" }
-    values: { layout: default, image: /images/portrait-480.jpg }
+    values: { layout: default, image: /images/og-card.jpg }
 
 exclude:
   - README.md

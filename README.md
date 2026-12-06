@@ -72,4 +72,4 @@ Commit and push to `master`. GitHub Pages ("Deploy from a branch: master / root"
 - Plugins, all MIT and on GitHub Pages' allow-list: `jekyll-seo-tag` (meta, Open Graph, canonical URLs), `jekyll-sitemap` (`/sitemap.xml`), `jekyll-redirect-from` (keeps old URLs working).
 - `html-proofer` (MIT), used for local checks only.
 - No third-party themes, fonts, icons, images or scripts. Fonts are the visitor's system fonts. The favicon is a simple self-made monogram.
-- Code in this repo is MIT. Text, portrait and syllabi are © Mustafa Ümit Öner. See `LICENSE`.
+- Code in this repo is MIT. Text and portrait are © Mustafa Ümit Öner; syllabi use Bahçeşehir University templates. See `LICENSE`.

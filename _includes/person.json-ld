@@ -5,14 +5,14 @@
   "name": {{ site.author.name | jsonify }},
   "alternateName": {{ site.author.alternate_name | jsonify }},
   "url": {{ site.url | jsonify }},
-  "image": {{ page.image | absolute_url | jsonify }},
+  "image": {{ "/images/portrait-480.jpg" | absolute_url | jsonify }},
   "jobTitle": {{ site.author.job_title | jsonify }},
-  "worksFor": { "@type": "Organization", "name": {{ site.author.employer | jsonify }} },
+  "worksFor": { "@type": "Organization", "name": {{ site.author.employer | jsonify }}, "url": "https://peak.com" },
   "alumniOf": [
     { "@type": "CollegeOrUniversity", "name": "National University of Singapore" },
     { "@type": "CollegeOrUniversity", "name": "Middle East Technical University" }
   ],
-  "knowsAbout": ["Machine learning", "Data science", "Player behavior", "Personalization", "Computational pathology"],
+  "knowsAbout": ["Machine learning", "Data science", "Player modeling", "Game AI", "Personalization", "Multiple instance learning", "Weakly supervised learning", "Computational pathology"],
   "sameAs": [{% for link in site.links %}{{ link.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
 }
 </script>

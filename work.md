@@ -1,7 +1,7 @@
 ---
 title: Selected work
 permalink: /work/
-description: Three themes from Mustafa Ümit Öner's work. Patient modeling and player modeling, game personalization, and computational pathology.
+description: How methods for modeling patients carry over to modeling players. Weak labels, indirect signals and per-individual evaluation.
 redirect_from:
   - /portfolio/
 ---
