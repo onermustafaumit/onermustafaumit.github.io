@@ -1,32 +1,26 @@
 # Courses taught at Bahçeşehir University, Department of Artificial Intelligence Engineering.
-# `syllabus` is a path under /files/.
 
 - term: Spring 2023
   code: AIN2002
   title: Introduction to Data Science
   level: Undergraduate
-  syllabus: /files/ain2002_syllabus__2023_spring.pdf
 
 - term: Spring 2023
   code: AIN3002
   title: Deep Learning
   level: Undergraduate
-  syllabus: /files/ain3002_syllabus__2023_spring.pdf
 
 - term: Fall 2022
   code: AIN2001
   title: Introduction to Artificial Intelligence
   level: Undergraduate
-  syllabus: /files/ain2001_syllabus__2022_fall.pdf
 
 - term: Fall 2022
   code: ARI5004
   title: Deep Learning
   level: Graduate
-  syllabus: /files/ari5004_syllabus__2022_fall.pdf
 
 - term: Spring 2022
   code: ARI5004
   title: Deep Learning
   level: Graduate
-  syllabus: /files/ari5004_syllabus__2022_spring.pdf

@@ -11,7 +11,7 @@ redirect_from:
   <div>
     <h1>Mustafa Ümit Öner</h1>
     <p class="tagline">From personalized medicine to personalized gaming.</p>
-    <p class="role">Lead Data Scientist at Peak Games · player modeling &amp; personalization</p>
+    <p class="role">Lead Data Scientist at <a href="https://peak.com">Peak Games</a> · player segmentation &amp; personalized level generation</p>
   </div>
 </div>
 
@@ -19,28 +19,20 @@ redirect_from:
 
 Different stakes, same core problem: learning something reliable about one person from noisy, indirect signals, and acting on it carefully.
 
-## Now
-
-**Lead Data Scientist at [Peak Games](https://peak.com).** I work on game AI, with a focus on player segmentation and personalized level generation.
-
 ## Selected work
 
 <ul class="entries">
   <li>
+    <h3><a href="/work/#personalization">Player behavior and game personalization</a></h3>
+    <p>What I work on now: understanding players from how they play, and adapting games to them.</p>
+  </li>
+  <li>
     <h3><a href="/work/#patient-to-player">Patient modeling to player modeling</a></h3>
     <p>What medical AI taught me about modeling individuals, and what carries over to games.</p>
   </li>
-  <li>
-    <h3><a href="/work/#personalization">Player behavior and game personalization</a></h3>
-    <p>The problem space: understanding players from their play, and adapting the experience to them.</p>
-  </li>
-  <li>
-    <h3><a href="/work/#pathology">Medical AI and computational pathology</a></h3>
-    <p>Weakly supervised learning on whole-slide images, from metastasis detection to tumor purity maps.</p>
-  </li>
 </ul>
 
-More about my background is on the [About](/about/) page, and my publications are under [Research](/research/).
+My research on machine learning for cancer pathology is under [Research](/research/), and the full story is on the [About](/about/) page.
 
 ## Contact {#contact}
 

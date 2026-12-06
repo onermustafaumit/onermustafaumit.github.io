@@ -35,7 +35,7 @@ Department of Artificial Intelligence Engineering, Bahçeşehir University, Ista
 {%- for c in site.data.teaching %}
   <li>
     <h3>{{ c.code }}: {{ c.title }}</h3>
-    <p class="meta">{{ c.level }} · {{ c.term }} · <a href="{{ c.syllabus }}">Syllabus (PDF)</a></p>
+    <p class="meta">{{ c.level }} · {{ c.term }}</p>
   </li>
 {%- endfor %}
 </ul>

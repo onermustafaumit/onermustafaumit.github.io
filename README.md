@@ -12,7 +12,7 @@ Personal site of Mustafa Ümit Öner. Plain Jekyll, built and hosted by GitHub P
 | Research intro                     | `research.md`                 |
 | Publications                       | `_data/publications.yml`      |
 | Talks                              | `_data/talks.yml`             |
-| Teaching                           | `_data/teaching.yml` (+ PDF in `files/`) |
+| Teaching                           | `_data/teaching.yml`          |
 | Name, job title, profile links, nav| `_config.yml`                 |
 | Look and feel                      | `assets/site.css`             |
 | Page frame (header/footer/meta)    | `_layouts/default.html`       |
@@ -40,7 +40,7 @@ Add an entry to `_data/publications.yml`, newest first within its group:
 
 ## Add a talk or course
 
-Append to `_data/talks.yml` (a title plus a list of events) or to `_data/teaching.yml` (put the syllabus PDF in `files/`).
+Append to `_data/talks.yml` (a title plus a list of events) or to `_data/teaching.yml`.
 
 ## Add writing
 
@@ -72,4 +72,4 @@ Commit and push to `master`. GitHub Pages ("Deploy from a branch: master / root"
 - Plugins, all MIT and on GitHub Pages' allow-list: `jekyll-seo-tag` (meta, Open Graph, canonical URLs), `jekyll-sitemap` (`/sitemap.xml`), `jekyll-redirect-from` (keeps old URLs working).
 - `html-proofer` (MIT), used for local checks only.
 - No third-party themes, fonts, icons, images or scripts. Fonts are the visitor's system fonts. The favicon is a simple self-made monogram.
-- Code in this repo is MIT. Text and portrait are © Mustafa Ümit Öner; syllabi use Bahçeşehir University templates. See `LICENSE`.
+- Code in this repo is MIT. Text and portrait are © Mustafa Ümit Öner. See `LICENSE`.
