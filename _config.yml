@@ -18,9 +18,10 @@ author:
   employer: Peak Games
 
 # Public profile links (shown in footer/contact and used as schema.org sameAs).
-# Add LinkedIn or email here once confirmed, e.g.
-#   - { name: LinkedIn, url: "https://www.linkedin.com/in/..." }
+# To add an email: - { name: Email, url: "mailto:you@example.com" }
 links:
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/mustafaumitoner/
   - name: GitHub
     url: https://github.com/onermustafaumit
   - name: Google Scholar

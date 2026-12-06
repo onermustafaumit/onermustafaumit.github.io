@@ -28,23 +28,25 @@ The parallel is in method, not stakes. A misjudged game experience is nothing li
 
 <p class="kicker">Current focus</p>
 
-At Peak Games I work on player behavior, game systems and personalization. Broadly, the questions are:
+At Peak Games my focus is game AI, especially **player segmentation** and **personalized level generation**. The broad questions are:
 
 - How do players actually experience a game, and how does that differ from player to player?
-- Which parts of a game's systems shape that experience, and how can we measure their effect reliably?
-- How can a game adapt to the person playing it without becoming opaque or unfair?
+- Which groups of players have meaningfully different needs, and how do we find them from play data?
+- How can game content, such as levels, adapt to the person playing it while staying fair and understandable?
+- How do we test these ideas carefully in a live game, so decisions rest on evidence?
 
-This work sits between data science and game design. Its value depends on close collaboration with the people who build the game, and on being clear about what the data does and does not show. I keep the specifics of internal work confidential.
+This work sits between data science and game design. It depends on data pipelines and experimentation that run in live games, and on close collaboration with product and engineering teams. I keep the specifics of internal work confidential.
 
 ## Medical AI and computational pathology {#pathology}
 
 <p class="kicker">Research</p>
 
-Before games, I worked on machine learning for digital histopathology, mainly **multiple instance learning**: training on whole-slide labels while reasoning about individual tissue regions. Selected contributions:
+Before games, I worked on machine learning for digital histopathology. Most of it used **multiple instance learning**: a gigapixel slide is treated as a bag of thousands of image patches that shares one diagnostic label, and the model has to learn which patches matter. Selected contributions:
 
-- **Weakly supervised clustering by exploiting unique class count**, ICLR 2020. Recovers class structure when the only supervision is how many distinct classes a bag of examples contains. [Paper](https://openreview.net/forum?id=B1xIj3VYvr)
-- **Spatially resolved tumor purity maps**, *Patterns* 2022. Predicts tumor purity from routine slides and maps how it varies within a tissue sample, across several cancer types. [Paper](https://doi.org/10.1016/j.patter.2021.100399)
-- **An AI-assisted tool for prostate cancer diagnosis**, *Patterns* 2022. Built for low-grade and low-volume cases, with open code and data. [Paper](https://doi.org/10.1016/j.patter.2022.100642)
-- **Distribution-based MIL pooling filters**, *Medical Image Analysis* 2023. Compares how patch-level evidence is combined into slide-level decisions. [Paper](https://doi.org/10.1016/j.media.2023.102813)
+- **Weakly supervised clustering by exploiting unique class count**, ICLR 2020. We showed that the number of distinct classes in a group of examples is enough supervision to cluster the individual examples. In practice the approach came close to fully supervised models, including for segmenting breast-cancer metastases. [Paper](https://openreview.net/forum?id=B1xIj3VYvr)
+- **Spatially resolved tumor purity maps**, *Patterns* 2022. We predicted the share of cancer cells in a sample from routine H&E slides, agreeing closely with genomic measurements across eight TCGA cohorts and a Singapore cohort. The model also maps how purity varies within the tissue. [Paper](https://doi.org/10.1016/j.patter.2021.100399)
+- **AI-assisted prostate cancer diagnosis**, *Patterns* 2022. A multi-resolution model helps pathologists find the few malignant glands in low-grade, low-volume biopsies, and it held up in external validation. We released the first public histopathology dataset of prostate cancer patients of Asian ancestry. [Paper](https://doi.org/10.1016/j.patter.2022.100642)
+- **Distribution-based MIL pooling filters**, *Medical Image Analysis* 2023. These filters summarize patch features as distributions rather than a mean or maximum. We proved they are more expressive, and they performed as well or better on lymph-node metastasis tasks. [Paper](https://doi.org/10.1016/j.media.2023.102813)
+- **Patient-level data segregation**, medRxiv 2020. We showed that splitting slides rather than patients between training and test sets leaks information and inflates results. Models should be judged on patients they have never seen. [Preprint](https://doi.org/10.1101/2020.04.23.20076406)
 
 Full list: [Research](/research/).

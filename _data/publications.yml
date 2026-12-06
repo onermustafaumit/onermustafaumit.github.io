@@ -9,6 +9,22 @@
 #             Papers with `featured` also appear on /research/.
 
 - group: journal
+  authors: Ozturk Sahin Alemdar, İlker Şahin, Mustafa Umit Oner, Ogün Altun, Ozan Keysan
+  title: Capacitor Lifetime Extension in Power Converter Systems Using Neural Networks
+  venue: IEEE Transactions on Industrial Electronics, 72(11):11250–11260
+  year: 2025
+  links:
+    - { label: paper, url: "https://doi.org/10.1109/TIE.2025.3553174" }
+
+- group: journal
+  authors: Ozturk Sahin Alemdar, Mustafa Umit Oner, Ogun Altun, Ozan Keysan
+  title: Ripple Minimization in Asymmetric Interleaved DC–DC Converters Using Neural Networks
+  venue: IEEE Transactions on Power Electronics, 39(3):3411–3421
+  year: 2024
+  links:
+    - { label: paper, url: "https://doi.org/10.1109/TPEL.2023.3339699" }
+
+- group: journal
   authors: Mustafa Umit Oner, Jared Marc Song Kye-Jet, Hwee Kuan Lee, Wing-Kin Sung
   title: "Distribution based MIL pooling filters: Experiments on a lymph node metastases dataset"
   venue: Medical Image Analysis, 87:102813
@@ -17,11 +33,11 @@
     - { label: paper, url: "https://doi.org/10.1016/j.media.2023.102813" }
     - { label: code & data, url: "https://github.com/onermustafaumit/mil_pooling_filters" }
   featured: >-
-    When a model only knows the label of a whole slide, not of each image patch,
-    it has to combine many patch-level signals into one decision. This paper compares
-    ways of doing that and finds that pooling patch features as distributions
-    outperforms point estimates such as the mean or maximum on a lymph-node
-    metastases dataset.
+    A gigapixel slide comes with one label, so a model must summarize thousands
+    of patches into a single representation. We introduce pooling filters that
+    summarize the full distribution of patch features rather than a single mean
+    or maximum, prove they capture more information, and show they perform as
+    well or better on lymph-node metastasis tasks (CAMELYON16).
 
 - group: journal
   authors: Mustafa Umit Oner, İlker Şahin, Ozan Keysan
@@ -43,9 +59,12 @@
     - { label: code, url: "https://doi.org/10.5281/zenodo.5982397" }
     - { label: data, url: "https://doi.org/10.5281/zenodo.5971763" }
   featured: >-
-    A decision-support tool built for the hardest everyday cases in prostate biopsy
-    review, where cancer is low-grade or occupies only a tiny part of the tissue.
-    Code and the dataset are openly available.
+    In low-grade, low-volume prostate biopsies, a pathologist may have to find a
+    few malignant glands among hundreds, and missing them can mean a repeat biopsy.
+    Our multi-resolution model looks at each gland and its neighborhood to flag
+    malignant ones, and it held up in external validation. We also released the
+    images as the first public histopathology dataset of prostate cancer patients
+    of Asian ancestry.
 
 - group: journal
   authors: Mustafa Umit Oner, Jianbin Chen, Egor Revkov, Anne James, Seow Ye Heng, Arife Neslihan Kaya, Jacob Josiah Santiago Alvarez, Angela Takano, Xin Min Cheng, Tony Kiat Hon Lim, Daniel Shao Weng Tan, Weiwei Zhai, Anders Jacobsen Skanderup, Wing-Kin Sung, Hwee Kuan Lee
@@ -56,9 +75,11 @@
     - { label: paper, url: "https://doi.org/10.1016/j.patter.2021.100399" }
     - { label: code, url: "https://doi.org/10.5281/zenodo.5606981" }
   featured: >-
-    Tumor purity, the share of cancer cells in a sample, is usually a single number
-    per sample. This work predicts it from routine histopathology slides and maps
-    how it varies across the tissue, across several cancer types.
+    Tumor purity, the share of cancer cells in a sample, decides which samples go
+    on to genomic analysis, yet pathologists' visual estimates vary and often
+    disagree with genomic measurements. Our model predicts purity from routine
+    H&E slides, agreeing closely with genomic values across eight TCGA cohorts and
+    a Singapore cohort, and maps how purity varies across the tissue.
 
 - group: journal
   authors: Mustafa Umit Oner, Hwee Kuan Lee, Wing-Kin Sung
@@ -69,9 +90,11 @@
     - { label: paper, url: "https://openreview.net/forum?id=B1xIj3VYvr" }
     - { label: code, url: "http://bit.ly/uniqueclasscount" }
   featured: >-
-    Learning to group data when the only supervision is how many different
-    classes each bag of examples contains. A weak signal at the group level is
-    enough to recover meaningful structure at the level of individual examples.
+    Can you cluster individual examples when the only label is how many distinct
+    classes a group of them contains? We prove that a perfect "unique class count"
+    classifier makes perfect clustering possible, and show in practice that the
+    approach comes close to fully supervised models, including for segmenting
+    breast-cancer metastases in lymph-node sections.
 
 - group: journal
   authors: Babak Ehteshami Bejnordi, Mitko Veta, Paul Johannes van Diest, Bram van Ginneken, Nico Karssemeijer, Geert Litjens, Jeroen A. W. M. van der Laak, and the CAMELYON16 Consortium (including Mustafa Umit Oner)
@@ -80,29 +103,6 @@
   year: 2017
   links:
     - { label: paper, url: "https://doi.org/10.1001/jama.2017.14585" }
-
-# --- Found on ORCID/Crossref, NOT yet confirmed for the site. Uncomment to publish. ---
-# - group: journal
-#   authors: Ozturk Sahin Alemdar, İlker Şahin, Mustafa Umit Oner, Ogün Altun, Ozan Keysan
-#   title: Capacitor Lifetime Extension in Power Converter Systems Using Neural Networks
-#   venue: IEEE Transactions on Industrial Electronics, 72(11):11250–11260
-#   year: 2025
-#   links:
-#     - { label: paper, url: "https://doi.org/10.1109/TIE.2025.3553174" }
-# - group: journal
-#   authors: Ozturk Sahin Alemdar, Mustafa Umit Oner, Ogun Altun, Ozan Keysan
-#   title: Ripple Minimization in Asymmetric Interleaved DC–DC Converters Using Neural Networks
-#   venue: IEEE Transactions on Power Electronics, 39(3):3411–3421
-#   year: 2024
-#   links:
-#     - { label: paper, url: "https://doi.org/10.1109/TPEL.2023.3339699" }
-# - group: preprint
-#   authors: Sepideh Naghshineh Kani, Burak Can Soyak, Melih Gokce, Zeynep Duyar, Hasan Alicikus, Özlem Yapıcıer, Mustafa Umit Oner
-#   title: CPU-ready deep learning approach for robust tissue region segmentation across multi-cohort H&E and IHC-stained whole slide images
-#   venue: medRxiv
-#   year: 2025
-#   links:
-#     - { label: preprint, url: "https://doi.org/10.1101/2025.01.16.25320663" }
 
 - group: preprint
   authors: Mustafa Umit Oner, Yi-Chih Cheng, Hwee Kuan Lee, Wing-Kin Sung
@@ -131,3 +131,13 @@
   year: 2022
   links:
     - { label: article, url: "https://doi.org/10.1016/j.patter.2022.100447" }
+
+# --- Found on ORCID, not selected for the site. Uncomment to publish. ---
+# - group: preprint
+#   authors: Sepideh Naghshineh Kani, Burak Can Soyak, Melih Gokce, Zeynep Duyar, Hasan Alicikus, Özlem Yapıcıer, Mustafa Umit Oner
+#   title: CPU-ready deep learning approach for robust tissue region segmentation across multi-cohort H&E and IHC-stained whole slide images
+#   venue: medRxiv
+#   year: 2025
+#   links:
+#     - { label: preprint, url: "https://doi.org/10.1101/2025.01.16.25320663" }
+

@@ -22,7 +22,7 @@ The two fields are very different, and the stakes are not comparable. The core q
 
 ## Now
 
-**Lead Data Scientist at [Peak Games](https://peak.com).** I work on player behavior, game systems and personalization.
+**Lead Data Scientist at [Peak Games](https://peak.com).** I work on game AI, with a focus on player segmentation and personalized level generation.
 
 ## Selected work
 
