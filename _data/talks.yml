@@ -1,0 +1,43 @@
+# Talks and presentations. Each talk title lists where/when it was given.
+
+- title: How strong are the weak labels in digital histopathology?
+  events:
+    - Seminar, Department of Artificial Intelligence, Universiti Malaya, Kuala Lumpur, Malaysia (online), January 2022
+    - Seminar, Department of Artificial Intelligence Engineering, Bahçeşehir University, Istanbul, Turkey (online), November 2021
+    - Seminar, KUIS AI Center, Koç University, Istanbul, Turkey (online), October 2021
+    - Seminar, Center for Virology and Vaccine Research, Harvard Medical School, Boston, MA, USA (online), September 2021
+
+- title: Novel Multiple Instance Learning Models for Digital Histopathology
+  events:
+    - Thesis defense, School of Computing, National University of Singapore, November 2021
+    - Seminar, Computer Engineering, TOBB ETU, Turkey (online), August 2021
+    - Doctoral seminar, School of Computing, National University of Singapore, April 2021
+
+- title: Deep Learning to Improve Cancer Diagnosis
+  events:
+    - Poster presentation, Bioinformatics Institute, A*STAR, Singapore (online), September 2021
+
+- title: Exploiting Coarse Level Labels of Tissue Images Using Deep Learning to Improve Cancer Diagnosis
+  events:
+    - Seminar, Artificial Intelligence, Analytics and Informatics (AI3), Singapore (online), September 2021
+
+- title: Predicting Genetic Intra-tumor Heterogeneity from Digital Histopathology Slides
+  events:
+    - Poster presentation, European Congress on Digital Pathology, June 2021
+
+- title: Predicting Tumor Purity from Histopathology Slides in a Pan-cancer Study
+  events:
+    - Scientific Progress Review Meeting, Bioinformatics Institute, A*STAR, Singapore, January 2021
+    - National Cancer Centre Singapore, September 2020
+
+- title: Weakly Supervised Clustering by Exploiting Unique Class Count
+  events:
+    - eko.ai Pte. Ltd., Singapore, May 2020
+    - International Conference on Learning Representations (online), April 2020
+    - Institute for Infocomm Research, A*STAR, Singapore, April 2020
+    - Ph.D. Student Symposium, Bioinformatics Institute, A*STAR, Singapore, January 2020
+
+- title: Intra-tumor Heterogeneity Through the Lens of Image Analysis
+  events:
+    - Scientific Progress Review Meeting, Bioinformatics Institute, A*STAR, Singapore, June 2018
+    - Genome Institute of Singapore, A*STAR, January 2018

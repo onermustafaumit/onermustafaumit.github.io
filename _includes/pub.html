@@ -1,0 +1,12 @@
+{%- comment -%} Renders one publication. Usage: {% include pub.html pub=p summary=true %} {%- endcomment -%}
+{%- assign p = include.pub -%}
+<li>
+  <span class="title">{{ p.title }}</span><br>
+  <span class="meta">{{ p.authors | replace: "Mustafa Umit Oner", "<strong>Mustafa Umit Oner</strong>" }}. <em>{{ p.venue }}</em>, {{ p.year }}.</span>
+  {%- if include.summary and p.featured %}
+  <p>{{ p.featured }}</p>
+  {%- endif %}
+  {%- if p.links %}
+  <span class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</span>
+  {%- endif %}
+</li>

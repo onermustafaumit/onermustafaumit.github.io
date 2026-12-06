@@ -1,31 +1,41 @@
----
-layout: compress
----
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="icon" href="{{ '/favicon.png' | relative_url }}" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16171a" media="(prefers-color-scheme: dark)">
+  {% if page.url == "/" %}{% include person.json-ld %}{% endif %}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav aria-label="Main">
+      <ul>
+        {% for item in site.nav %}
+        {% assign section = item.url | split: "#" | first %}
+        <li><a href="{{ item.url | relative_url }}"{% if section != "/" and page.url contains section %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+  </header>
 
-{% include base_path %}
-
-<!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
-  <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-  </head>
-
-  <body>
-
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
+  <main id="main">
     {{ content }}
+  </main>
 
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div>
-
-    {% include scripts.html %}
-
-  </body>
+  <footer class="site-footer">
+    <ul class="links">
+      {% for link in site.links %}<li><a href="{{ link.url }}">{{ link.name }}</a></li>{% endfor %}
+      <li><a href="{{ '/archive/' | relative_url }}">Archive</a></li>
+    </ul>
+    <p>© {{ site.time | date: "%Y" }} {{ site.author.name }}</p>
+  </footer>
+</body>
 </html>

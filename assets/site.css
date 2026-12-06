@@ -1,0 +1,125 @@
+/* Mustafa Ümit Öner — site styles. No dependencies, system fonts only. */
+
+:root {
+  --bg: #fbfaf7;
+  --text: #1d1f23;
+  --muted: #5b5f66;
+  --rule: #e2dfd8;
+  --accent: #1f5f7a;
+  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --measure: 40rem;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16171a;
+    --text: #e7e5e0;
+    --muted: #a3a6ad;
+    --rule: #2e3036;
+    --accent: #8cc4d9;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.125rem/1.65 var(--serif);
+  text-rendering: optimizeLegibility;
+}
+
+.site-header, main, .site-footer {
+  max-width: var(--measure);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Links & focus */
+a { color: var(--accent); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+.skip {
+  position: absolute; left: 1rem; top: -3rem;
+  background: var(--text); color: var(--bg); padding: 0.5rem 0.75rem;
+  font-family: var(--sans); font-size: 0.9rem;
+}
+.skip:focus { top: 1rem; }
+
+/* Header */
+.site-header {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding-top: 2rem; padding-bottom: 2rem;
+  font-family: var(--sans);
+}
+.site-name { color: var(--text); font-weight: 600; text-decoration: none; letter-spacing: -0.01em; }
+.site-header ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin: 0; padding: 0; list-style: none; font-size: 0.95rem; }
+.site-header nav a { color: var(--muted); text-decoration: none; }
+.site-header nav a:hover, .site-header nav a[aria-current] { color: var(--text); }
+.site-header nav a[aria-current] { text-decoration: underline; text-underline-offset: 0.4em; }
+
+/* Typography */
+h1, h2, h3 { line-height: 1.25; letter-spacing: -0.015em; font-weight: 600; }
+h1 { font-size: 2.1rem; margin: 1.5rem 0 0.75rem; }
+h2 { font-size: 1.4rem; margin: 3rem 0 0.75rem; }
+h3 { font-size: 1.12rem; margin: 2rem 0 0.4rem; }
+p, ul, ol { margin: 0 0 1.1rem; }
+ul, ol { padding-left: 1.25rem; }
+li { margin-bottom: 0.35rem; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 3rem 0; }
+small, .meta, .kicker { font-family: var(--sans); color: var(--muted); }
+.meta { font-size: 0.9rem; }
+.kicker { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.25rem; }
+
+/* Home intro */
+.intro { display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin: 1rem 0 2rem; }
+.intro img { width: 7.5rem; height: 7.5rem; object-fit: cover; object-position: 50% 30%; border-radius: 50%; }
+.intro h1 { margin-top: 0; }
+.lede { font-size: 1.3rem; line-height: 1.5; }
+.tagline { font-family: var(--sans); font-size: 1rem; color: var(--muted); }
+@media (min-width: 40rem) {
+  .intro { grid-template-columns: 7.5rem 1fr; align-items: start; gap: 2rem; }
+}
+
+/* Cards / lists of work and papers */
+.entries { list-style: none; padding: 0; }
+.entries > li { border-top: 1px solid var(--rule); padding: 1.1rem 0 0.4rem; margin: 0; }
+.entries > li:last-child { border-bottom: 1px solid var(--rule); }
+.entries h3 { margin: 0 0 0.3rem; font-size: 1.1rem; }
+.entries p { margin-bottom: 0.6rem; }
+
+.pubs { padding-left: 1.5rem; }
+.pubs li { margin-bottom: 1.4rem; }
+.pubs .title { font-weight: 600; }
+.pubs .meta { font-size: 0.82rem; line-height: 1.5; display: inline-block; margin-top: 0.2rem; }
+.pubs .meta strong { color: var(--text); font-weight: 600; }
+.pubs p { margin: 0.5rem 0 0.2rem; }
+.pubs .links { display: block; margin-top: 0.3rem; }
+.pubs .links a { font-family: var(--sans); font-size: 0.85rem; margin-right: 0.6rem; }
+
+/* Footer */
+.site-footer {
+  margin-top: 5rem; padding-top: 1.5rem; padding-bottom: 3rem;
+  border-top: 1px solid var(--rule);
+  font-family: var(--sans); font-size: 0.9rem; color: var(--muted);
+}
+.links { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; list-style: none; padding: 0; margin: 0 0 0.75rem; }
+.site-footer p { margin: 0; }
+
+@media (max-width: 30rem) {
+  body { font-size: 1.0625rem; }
+  h1 { font-size: 1.75rem; }
+  .lede { font-size: 1.18rem; }
+}
+
+@media print {
+  .site-header nav, .site-footer .links, .skip { display: none; }
+  a { color: inherit; }
+}
