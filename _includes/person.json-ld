@@ -5,7 +5,7 @@
   "name": {{ site.author.name | jsonify }},
   "alternateName": {{ site.author.alternate_name | jsonify }},
   "url": {{ site.url | jsonify }},
-  "image": {{ "/images/portrait-480.jpg" | absolute_url | jsonify }},
+  "description": {{ site.description | strip | jsonify }},
   "jobTitle": {{ site.author.job_title | jsonify }},
   "worksFor": { "@type": "Organization", "name": {{ site.author.employer | jsonify }}, "url": "https://peak.com" },
   "alumniOf": [

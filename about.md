@@ -1,7 +1,7 @@
 ---
-title: About
+title: About Mustafa
 permalink: /about/
-description: The career of Mustafa Ümit Öner, from machine learning research and medical AI to data science in games.
+description: "Mustafa Ümit Öner: Lead Data Scientist at Peak Games; former Assistant Professor of AI Engineering; PhD NUS in machine learning for histopathology."
 redirect_from:
   - /cv/
   - /resume

@@ -7,7 +7,6 @@ redirect_from:
 ---
 
 <div class="intro">
-  <img src="/images/portrait-480.jpg" alt="Portrait of Mustafa Ümit Öner" width="120" height="120">
   <div>
     <h1>Mustafa Ümit Öner</h1>
     <p class="tagline">From personalized medicine to personalized gaming.</p>
@@ -32,7 +31,7 @@ Different stakes, same core problem: learning something reliable about one perso
   </li>
 </ul>
 
-My research on machine learning for cancer pathology is under [Research](/research/), and the full story is on the [About](/about/) page.
+Earlier: [research on weakly supervised learning for cancer pathology](/research/). Background: [About](/about/).
 
 ## Contact {#contact}
 

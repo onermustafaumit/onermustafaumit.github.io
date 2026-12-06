@@ -1,14 +1,14 @@
 ---
-title: Selected work
+title: "Work: player modeling and personalization"
 permalink: /work/
-description: How methods for modeling patients carry over to modeling players. Weak labels, indirect signals and per-individual evaluation.
+description: Player segmentation and personalized level generation at Peak Games, and how methods from medical AI carry over to player modeling.
 redirect_from:
   - /portfolio/
 ---
 
-# Selected work
+# Work
 
-What I work on now, and the research that led here.
+What I work on now, and the research behind how I approach it.
 
 ## Player behavior and game personalization {#personalization}
 
@@ -20,6 +20,8 @@ At Peak Games my focus is game AI, especially **player segmentation** and **pers
 - Which groups of players have meaningfully different needs, and how do we find them from play data?
 - How can game content, such as levels, adapt to the person playing it while staying fair and understandable?
 - How do we test these ideas carefully in a live game, so decisions rest on evidence?
+
+The methods carry over from my research: learning from aggregate labels, evaluating per individual, and keeping models interpretable enough for designers to question.
 
 This work sits between data science and game design. It depends on data pipelines and experimentation that run in live games, and on close collaboration with product and engineering teams. I keep the specifics of internal work confidential.
 
