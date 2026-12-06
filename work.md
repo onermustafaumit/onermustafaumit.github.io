@@ -23,7 +23,7 @@ At Peak Games my focus is game AI, especially **player segmentation** and **pers
 
 The methods carry over from my research: learning from aggregate labels, evaluating per individual, and keeping models interpretable enough for designers to question.
 
-This work sits between data science and game design. It depends on data pipelines and experimentation that run in live games, and on close collaboration with product and engineering teams. I keep the specifics of internal work confidential.
+This work sits between data science and game design. It depends on data pipelines and experimentation that run in live games, and on close collaboration with product and engineering teams.
 
 ## Patient modeling → player modeling {#patient-to-player}
 
