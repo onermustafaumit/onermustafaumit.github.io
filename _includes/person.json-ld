@@ -1,0 +1,18 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": {{ site.author.name | jsonify }},
+  "alternateName": {{ site.author.alternate_name | jsonify }},
+  "url": {{ site.url | jsonify }},
+  "description": {{ site.description | strip | jsonify }},
+  "jobTitle": {{ site.author.job_title | jsonify }},
+  "worksFor": { "@type": "Organization", "name": {{ site.author.employer | jsonify }}, "url": "https://peak.com" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "National University of Singapore" },
+    { "@type": "CollegeOrUniversity", "name": "Middle East Technical University" }
+  ],
+  "knowsAbout": ["Machine learning", "Data science", "Player modeling", "Game AI", "Personalization", "Multiple instance learning", "Weakly supervised learning", "Computational pathology"],
+  "sameAs": [{% for link in site.links %}{{ link.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+}
+</script>

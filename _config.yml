@@ -1,0 +1,59 @@
+# Site settings. Restart `bundle exec jekyll serve` after editing this file.
+
+title: Mustafa Ümit Öner
+tagline: Lead Data Scientist, Player Modeling & Personalization
+description: >-
+  Lead Data Scientist at Peak Games working on player modeling and game
+  personalization, after a decade of machine learning research in medical AI.
+url: https://onermustafaumit.github.io
+baseurl: ""
+lang: en
+theme: null  # no GitHub Pages default theme; styles live in assets/site.css
+
+author:
+  name: Mustafa Ümit Öner
+  alternate_name: Mustafa Umit Oner
+  job_title: Lead Data Scientist
+  employer: Peak Games
+
+# Public profile links (shown in footer/contact and used as schema.org sameAs).
+# To add an email: - { name: Email, url: "mailto:you@example.com" }
+links:
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/mustafaumitoner/
+  - name: GitHub
+    url: https://github.com/onermustafaumit
+  - name: Google Scholar
+    url: https://scholar.google.com/citations?user=ELQAk70AAAAJ
+  - name: ORCID
+    url: https://orcid.org/0000-0003-4252-9167
+
+# Main navigation
+nav:
+  - { title: About, url: /about/ }
+  - { title: Work, url: /work/ }
+  - { title: Research, url: /research/ }
+  - { title: Contact, url: /#contact }
+
+# Only plugins that GitHub Pages runs natively
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-redirect-from
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default, image: /images/og-card.jpg }
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle

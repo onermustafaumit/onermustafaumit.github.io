@@ -1,0 +1,26 @@
+# Courses taught at Bahçeşehir University, Department of Artificial Intelligence Engineering.
+
+- term: Spring 2023
+  code: AIN2002
+  title: Introduction to Data Science
+  level: Undergraduate
+
+- term: Spring 2023
+  code: AIN3002
+  title: Deep Learning
+  level: Undergraduate
+
+- term: Fall 2022
+  code: AIN2001
+  title: Introduction to Artificial Intelligence
+  level: Undergraduate
+
+- term: Fall 2022
+  code: ARI5004
+  title: Deep Learning
+  level: Graduate
+
+- term: Spring 2022
+  code: ARI5004
+  title: Deep Learning
+  level: Graduate

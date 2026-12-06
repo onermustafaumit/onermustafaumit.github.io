@@ -1,0 +1,143 @@
+# Publications. Newest first within each group.
+#
+# Fields
+#   group:    journal | preprint | abstract | interview   (controls the heading)
+#   authors:  plain text; "Mustafa Umit Oner" is bolded automatically
+#   title, venue, year
+#   links:    list of { label, url }
+#   featured: optional; a one/two-sentence plain-language note.
+#             Papers with `featured` also appear on /research/.
+
+- group: journal
+  authors: Ozturk Sahin Alemdar, İlker Şahin, Mustafa Umit Oner, Ogün Altun, Ozan Keysan
+  title: Capacitor Lifetime Extension in Power Converter Systems Using Neural Networks
+  venue: IEEE Transactions on Industrial Electronics, 72(11):11250–11260
+  year: 2025
+  links:
+    - { label: paper, url: "https://doi.org/10.1109/TIE.2025.3553174" }
+
+- group: journal
+  authors: Ozturk Sahin Alemdar, Mustafa Umit Oner, Ogun Altun, Ozan Keysan
+  title: Ripple Minimization in Asymmetric Interleaved DC–DC Converters Using Neural Networks
+  venue: IEEE Transactions on Power Electronics, 39(3):3411–3421
+  year: 2024
+  links:
+    - { label: paper, url: "https://doi.org/10.1109/TPEL.2023.3339699" }
+
+- group: journal
+  authors: Mustafa Umit Oner, Jared Marc Song Kye-Jet, Hwee Kuan Lee, Wing-Kin Sung
+  title: "Distribution based MIL pooling filters: Experiments on a lymph node metastases dataset"
+  venue: Medical Image Analysis, 87:102813
+  year: 2023
+  links:
+    - { label: paper, url: "https://doi.org/10.1016/j.media.2023.102813" }
+    - { label: code & data, url: "https://github.com/onermustafaumit/mil_pooling_filters" }
+  featured: >-
+    A gigapixel slide comes with one label, so a model must summarize thousands
+    of patches into a single representation. We introduce pooling filters that
+    summarize the full distribution of patch features rather than a single mean
+    or maximum, prove they capture more information, and show they perform as
+    well or better on lymph-node metastasis tasks (CAMELYON16).
+
+- group: journal
+  authors: Mustafa Umit Oner, İlker Şahin, Ozan Keysan
+  title: Neural Networks Detect Inter-Turn Short Circuit Faults Using Inverter Switching Statistics for a Closed-Loop Controlled Motor Drive
+  venue: IEEE Transactions on Energy Conversion, 38(4):2387–2395
+  year: 2023
+  links:
+    - { label: paper, url: "https://doi.org/10.1109/TEC.2023.3274052" }
+    - { label: preprint, url: "https://doi.org/10.36227/techrxiv.19145444" }
+    - { label: code & data, url: "https://doi.org/10.5281/zenodo.6774359" }
+
+- group: journal
+  authors: Mustafa Umit Oner, Mei Ying Ng, Danilo Medina Giron, Cecilia Ee Chen Xi, Louis Ang Yuan Xiang, Malay Singh, Weimiao Yu, Wing-Kin Sung, Chin Fong Wong, Hwee Kuan Lee
+  title: An AI-assisted tool for efficient prostate cancer diagnosis in low-grade and low-volume cases
+  venue: Patterns, 3(12):100642
+  year: 2022
+  links:
+    - { label: paper, url: "https://doi.org/10.1016/j.patter.2022.100642" }
+    - { label: code, url: "https://doi.org/10.5281/zenodo.5982397" }
+    - { label: data, url: "https://doi.org/10.5281/zenodo.5971763" }
+  featured: >-
+    In low-grade, low-volume prostate biopsies, a pathologist may have to find a
+    few malignant glands among hundreds, and missing them can mean a repeat biopsy.
+    Our multi-resolution model looks at each gland and its neighborhood to flag
+    malignant ones, and it held up in external validation. We also released the
+    images as the first public histopathology dataset of prostate cancer patients
+    of Asian ancestry.
+
+- group: journal
+  authors: Mustafa Umit Oner, Jianbin Chen, Egor Revkov, Anne James, Seow Ye Heng, Arife Neslihan Kaya, Jacob Josiah Santiago Alvarez, Angela Takano, Xin Min Cheng, Tony Kiat Hon Lim, Daniel Shao Weng Tan, Weiwei Zhai, Anders Jacobsen Skanderup, Wing-Kin Sung, Hwee Kuan Lee
+  title: Obtaining spatially resolved tumor purity maps using deep multiple instance learning in a pan-cancer study
+  venue: Patterns, 3(2):100399
+  year: 2022
+  links:
+    - { label: paper, url: "https://doi.org/10.1016/j.patter.2021.100399" }
+    - { label: code, url: "https://doi.org/10.5281/zenodo.5606981" }
+  featured: >-
+    Tumor purity, the share of cancer cells in a sample, decides which samples go
+    on to genomic analysis, yet pathologists' visual estimates vary and often
+    disagree with genomic measurements. Our model predicts purity from routine
+    H&E slides, agreeing closely with genomic values across eight TCGA cohorts and
+    a Singapore cohort, and maps how purity varies across the tissue.
+
+- group: journal
+  authors: Mustafa Umit Oner, Hwee Kuan Lee, Wing-Kin Sung
+  title: Weakly supervised clustering by exploiting unique class count
+  venue: International Conference on Learning Representations (ICLR)
+  year: 2020
+  links:
+    - { label: paper, url: "https://openreview.net/forum?id=B1xIj3VYvr" }
+    - { label: code, url: "http://bit.ly/uniqueclasscount" }
+  featured: >-
+    Can you cluster individual examples when the only label is how many distinct
+    classes a group of them contains? We prove that a perfect "unique class count"
+    classifier makes perfect clustering possible, and show in practice that the
+    approach comes close to fully supervised models, including for segmenting
+    breast-cancer metastases in lymph-node sections.
+
+- group: journal
+  authors: Babak Ehteshami Bejnordi, Mitko Veta, Paul Johannes van Diest, Bram van Ginneken, Nico Karssemeijer, Geert Litjens, Jeroen A. W. M. van der Laak, and the CAMELYON16 Consortium (including Mustafa Umit Oner)
+  title: Diagnostic Assessment of Deep Learning Algorithms for Detection of Lymph Node Metastases in Women With Breast Cancer
+  venue: JAMA, 318(22):2199–2210
+  year: 2017
+  links:
+    - { label: paper, url: "https://doi.org/10.1001/jama.2017.14585" }
+
+- group: preprint
+  authors: Mustafa Umit Oner, Yi-Chih Cheng, Hwee Kuan Lee, Wing-Kin Sung
+  title: Training machine learning models on patient level data segregation is crucial in practical clinical applications
+  venue: medRxiv
+  year: 2020
+  links:
+    - { label: preprint, url: "https://doi.org/10.1101/2020.04.23.20076406" }
+
+- group: abstract
+  authors: Mustafa Umit Oner, Jianbin Chen, Weiwei Zhai, Wing-Kin Sung, Hwee Kuan Lee
+  title: Predicting genetic intra-tumor heterogeneity from digital histopathology slides
+  venue: European Congress on Digital Pathology (ECDP)
+  year: 2021
+
+- group: abstract
+  authors: Mustafa Umit Oner, Hwee Kuan Lee, Wing-Kin Sung
+  title: A fully automated pipeline for human epidermal growth factor receptor 2 expression prediction in invasive breast cancer
+  venue: European Congress on Digital Pathology (ECDP)
+  year: 2020
+
+- group: interview
+  authors: Mustafa Umit Oner, Wing-Kin Sung, Hwee Kuan Lee
+  title: "Oner, Sung, and Lee: Researchers in digital pathology for the future of modern medicine"
+  venue: Patterns, 3(2):100447
+  year: 2022
+  links:
+    - { label: article, url: "https://doi.org/10.1016/j.patter.2022.100447" }
+
+# --- Found on ORCID, not selected for the site. Uncomment to publish. ---
+# - group: preprint
+#   authors: Sepideh Naghshineh Kani, Burak Can Soyak, Melih Gokce, Zeynep Duyar, Hasan Alicikus, Özlem Yapıcıer, Mustafa Umit Oner
+#   title: CPU-ready deep learning approach for robust tissue region segmentation across multi-cohort H&E and IHC-stained whole slide images
+#   venue: medRxiv
+#   year: 2025
+#   links:
+#     - { label: preprint, url: "https://doi.org/10.1101/2025.01.16.25320663" }
+
